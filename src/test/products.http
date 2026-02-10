@@ -1,0 +1,13 @@
+### Cadastrar um novo produto
+POST http://localhost:8080/products
+Content-Type: application/json
+
+{
+  "name": "Teclado Mecânico",
+  "price": 350.00
+}
+
+###
+
+### Listar todos os produtos
+GET http://localhost:8080/products
