@@ -33,8 +33,9 @@ graph TD
 ### Passos
 
 1. Clone o repositório.
-2. O Spring Boot detectará o arquivo `docker-compose.yml` e subirá o banco automaticamente.
-3. Execute a aplicação:
+2. Defina a variável de ambiente `DB_PASSWORD` com a senha que o banco local deve usar.
+3. O Spring Boot detectará o arquivo `docker-compose.yml` e subirá o banco automaticamente.
+4. Execute a aplicação:
 ```bash
 ./mvnw spring-boot:run
 
